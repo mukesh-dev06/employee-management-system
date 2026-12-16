@@ -10,4 +10,5 @@ public interface EmployeeService {
 	public Employee saveEmployee(Employee employee);
 	public Employee getEmployee(Long id);
 	public void deleteEmployee(Long id);
+	Employee updateEmployee(Long id, Employee updatedEmployee);
 }
